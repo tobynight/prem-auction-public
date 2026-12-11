@@ -1,0 +1,24 @@
+{
+  "name": "prem-auction",
+  "version": "1.0.0",
+  "description": "Online football auction party game: bid on Premier League players, build an XI, play a league.",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/smoke.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@neon/config": "^1.14.19",
+    "@neon/env": "^2.1.22",
+    "express": "4.22.3",
+    "pg": "8.13.1",
+    "socket.io": "4.8.1"
+  },
+  "devDependencies": {
+    "socket.io-client": "^4.8.1"
+  }
+}

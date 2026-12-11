@@ -1,0 +1,94 @@
+/* Room chat: button bottom right, panel above it. Drawn outside #app by chat.js. */
+.chat [hidden], .chat[hidden] { display: none !important; }
+.chat { --chat-edge: 16px; font-family: var(--body); color: var(--chalk); }
+.chat button:focus-visible, .chat-list:focus-visible { outline: 3px solid var(--card); outline-offset: 2px; }
+
+.chat-btn {
+  position: fixed; z-index: 40;
+  right: calc(var(--chat-edge) + env(safe-area-inset-right, 0px));
+  bottom: calc(var(--chat-edge) + env(safe-area-inset-bottom, 0px));
+  display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 8px 16px;
+  background: var(--turf-800); color: var(--chalk);
+  border: 2px solid var(--card); border-radius: var(--r-md);
+  font-weight: 700; box-shadow: 0 6px 18px rgba(0,0,0,.5);
+}
+.chat-btn:hover { background: var(--turf-700); }
+.chat-count { min-width: 22px; padding: 1px 6px; border-radius: 11px; background: var(--card); color: var(--card-ink); font-size: 14px; line-height: 20px; text-align: center; font-variant-numeric: tabular-nums; }
+
+/* Latest message while the panel is closed. One line, and clicks go through it. */
+.chat-preview {
+  position: fixed; z-index: 39; pointer-events: none;
+  right: calc(var(--chat-edge) + 126px + env(safe-area-inset-right, 0px));
+  bottom: calc(var(--chat-edge) + 3px + env(safe-area-inset-bottom, 0px));
+  max-width: min(300px, calc(100vw - 2 * var(--chat-edge) - 126px)); padding: 8px 12px;
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+  background: var(--turf-800); border: 1px solid var(--line); border-radius: var(--r-md);
+  font-size: 15px; line-height: 20px; box-shadow: 0 6px 18px rgba(0,0,0,.5);
+}
+
+.chat-panel {
+  position: fixed; z-index: 41;
+  right: calc(var(--chat-edge) + env(safe-area-inset-right, 0px));
+  bottom: calc(var(--chat-edge) + 54px + env(safe-area-inset-bottom, 0px));
+  width: 340px; height: min(440px, calc(100vh - 110px));
+  display: flex; flex-direction: column;
+  background: var(--turf-800); border: 2px solid var(--line); border-radius: var(--r-md);
+  box-shadow: 0 16px 40px rgba(0,0,0,.6); overflow: hidden;
+}
+.chat-head { flex: none; display: flex; align-items: center; justify-content: space-between; padding: 8px 8px 8px 14px; background: var(--turf-700); border-bottom: 1px solid var(--line); }
+.chat-head h2 { font-size: 22px; }
+.chat-close { min-height: 36px; padding: 4px 12px; background: transparent; color: var(--chalk); border: 1px solid transparent; border-radius: var(--r-sm); font-size: 14px; font-weight: 700; }
+.chat-close:hover { background: var(--turf-600); }
+
+.chat-list { flex: 1 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 10px; }
+.chat-list:focus-visible { outline-offset: -3px; }
+.chat-empty { margin: 4px; color: var(--chalk-2); font-size: 15px; }
+.chat-msg { padding: 5px 8px; border-radius: var(--r-sm); font-size: 15px; line-height: 1.4; overflow-wrap: anywhere; }
+.chat-msg + .chat-msg { margin-top: 2px; }
+.chat-msg.mine { background: var(--turf-700); }
+.chat-name { margin-right: 6px; font-weight: 700; }
+.chat-msg.spec .chat-name { color: var(--chalk-2); }
+.chat-tag { margin-right: 6px; padding: 0 5px; border: 1px solid var(--line); border-radius: 4px; color: var(--chalk-2); font-size: 12px; }
+
+.chat-error { flex: none; margin: 0; padding: 6px 14px; color: #FFC2D4; font-size: 14px; font-weight: 600; }
+.chat-error:empty { padding: 0; }
+.chat-row { flex: none; display: flex; gap: 8px; padding: 10px; border-top: 1px solid var(--line); }
+/* 16px text: anything smaller makes iPhones zoom in on the box. */
+.chat-input { flex: 1 1 auto; min-width: 0; min-height: 44px; padding: 8px 12px; background: var(--turf-900); color: var(--chalk); border: 2px solid var(--line); border-radius: var(--r-sm); font-size: 16px; }
+.chat-input::placeholder { color: var(--chalk-3); opacity: 1; }
+.chat-input:focus { outline: none; border-color: var(--card); }
+.chat-send { flex: none; min-height: 44px; padding: 8px 14px; background: var(--card); color: var(--card-ink); border: 0; border-radius: var(--r-sm); font-weight: 700; }
+.chat-send:disabled { opacity: .5; }
+
+/* Where the page reaches under the button, leave it room at the bottom. */
+@media (max-width: 1400px) {
+  body.has-chat #app { padding-bottom: 84px; }
+  body.has-chat .readybar { bottom: 70px; }
+}
+
+@media (max-width: 600px) {
+  .chat { --chat-edge: 10px; }
+  .chat-btn { padding: 6px 12px; font-size: 15px; }
+  .chat-preview { right: calc(var(--chat-edge) + 108px + env(safe-area-inset-right, 0px)); max-width: calc(100vw - 2 * var(--chat-edge) - 108px); }
+  /* Full width along the bottom, low enough to leave the bid buttons clear, and above the keyboard. */
+  .chat-panel { left: 0; right: 0; bottom: var(--chat-kb, 0px); width: auto; height: min(224px, calc(var(--chat-vh, 100vh) * .46)); border-width: 2px 0 0; border-color: var(--card); border-radius: var(--r-md) var(--r-md) 0 0; }
+  .chat-row { padding-bottom: calc(10px + env(safe-area-inset-bottom, 0px)); }
+  .chat.open .chat-btn { visibility: hidden; }
+  body.chat-open #app { padding-bottom: 244px; } /* so the end of the page can scroll clear of the panel */
+  .chat-head { padding: 2px 4px 2px 14px; }
+  /* Page messages sit above the button and the panel. */
+  body.has-chat #toast { z-index: 45; bottom: 64px; }
+  body.has-chat #toast:not(.on) { transform: translateX(-50%) translateY(220px); }
+}
+
+html[data-theme="dark"] .chat-panel, html[data-theme="dark"] .chat-preview { border-color: rgba(255,255,255,.28); box-shadow: 0 0 0 1px #000, 0 16px 40px rgba(0,0,0,.8); }
+html[data-theme="dark"] .chat-head, html[data-theme="dark"] .chat-row { border-color: rgba(255,255,255,.16); }
+html[data-theme="dark"] .chat-input, html[data-theme="dark"] .chat-tag { border-color: rgba(255,255,255,.28); }
+html[data-theme="dark"] .chat-input:focus { border-color: var(--card); }
+
+/* In the auction: a box on the page beside the squad, above top purchases. */
+.chatslot:empty { display: none; }
+.chat-panel.docked, html[data-theme="dark"] .chat-panel.docked { position: static; width: auto; height: 300px; box-shadow: none; }
+.chat-panel.docked .chat-close { display: none; }
+.chat-panel.docked .chat-head { padding: 8px 14px; }
+.chat-panel.docked button:focus-visible { outline: 3px solid var(--card); outline-offset: 2px; }

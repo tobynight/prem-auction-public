@@ -1,0 +1,155 @@
+/* Dark theme. Loaded after style.css; active only while <html data-theme="dark">.
+   Layers, darkest to lightest: page, panel (turf-800), raised (turf-700), control (turf-600).
+   Every selector carries the theme scope, which outranks the plain single-class rules in style.css,
+   so variants (.primary, .lead, .isout ...) are restated here in the same order. */
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --turf-900: #0B090E;
+  --turf-800: #19161E;
+  --turf-700: #26212E;
+  --turf-600: #352E40;
+  --line: #7D718E;
+  --soft: #3D3549;
+  --chalk: #ECE8F0;
+  --chalk-2: #C0B8CA;
+  --chalk-3: #A39AB0;
+  --card: #2FD98C;
+  --card-ink: #06170E;
+  --red: #D1124F;
+  --red-text: #FF7DA0;
+  --sky: #62D5DD;
+  --cover: #EDC04A;
+  --yellow: #EDC04A;
+  --win: #2FD98C;
+  --draw: #C0B8CA;
+  --loss: #FF7DA0;
+  --paper: #352E40;
+  --paper-2: #3F374C;
+  --ink: #ECE8F0;
+  --ink-2: #C0B8CA;
+  --ok: #2FD98C;
+  --bronze: #D9A075;
+  --silver: #C3CCD7;
+  --gold: #EFC252;
+}
+html[data-theme="dark"] body { background: radial-gradient(1100px 520px at 50% -8%, rgba(72,40,92,.28) 0%, transparent 70%) fixed, #0B090E; }
+
+/* ---------- panels ---------- */
+html[data-theme="dark"] .panel, html[data-theme="dark"] .bidpanel, html[data-theme="dark"] .autolist, html[data-theme="dark"] .mpanel, html[data-theme="dark"] .lockbar, html[data-theme="dark"] .award { background: var(--turf-800); border-color: var(--soft); }
+html[data-theme="dark"] .panel, html[data-theme="dark"] .bidpanel { box-shadow: 0 8px 22px rgba(0,0,0,.4); }
+html[data-theme="dark"] .panel .panel, html[data-theme="dark"] .panel .bidpanel { box-shadow: none; }
+html[data-theme="dark"] .bidpanel.leading { border-color: var(--card); box-shadow: 0 0 0 2px var(--card); }
+html[data-theme="dark"] .readybar { background: var(--turf-700); border-color: var(--line); }
+html[data-theme="dark"] .mlist li, html[data-theme="dark"] .deadline, html[data-theme="dark"] .teamovr, html[data-theme="dark"] .comm li:not(.goal), html[data-theme="dark"] .fixtures li { background: var(--turf-700); }
+html[data-theme="dark"] .needs div { background: var(--turf-600); }
+html[data-theme="dark"] .teamovr .needs div { background: var(--turf-800); }
+html[data-theme="dark"] .sqhead, html[data-theme="dark"] .tbl td { border-color: var(--soft); }
+html[data-theme="dark"] .tbl tr.me td { background: rgba(47,217,140,.11); }
+html[data-theme="dark"] .tstat { border-color: var(--soft); }
+html[data-theme="dark"] .specbar { background: #16292E; border-color: #3F7C83; }
+html[data-theme="dark"] .conn, html[data-theme="dark"] .deadline.hot b, html[data-theme="dark"] .clock.hot .secs { color: var(--red-text); }
+
+/* ---------- buttons and inputs ---------- */
+html[data-theme="dark"] .btn { background: var(--turf-600); border-color: var(--line); box-shadow: inset 0 1px 0 rgba(255,255,255,.07); }
+html[data-theme="dark"] .btn:hover:not(:disabled) { background: #453C53; }
+html[data-theme="dark"] .btn:disabled { opacity: .55; }
+html[data-theme="dark"] .btn.ghost { background: var(--turf-700); }
+html[data-theme="dark"] .btn.ghost:hover:not(:disabled) { background: #3A3246; }
+html[data-theme="dark"] .btn.danger { background: #3A1524; border-color: #C93863; color: #FFB3C6; }
+html[data-theme="dark"] .btn.danger:hover:not(:disabled) { background: #521C32; }
+html[data-theme="dark"] .btn.primary { background: var(--card); border-color: var(--card); color: var(--card-ink); box-shadow: 0 3px 0 #17774C; }
+html[data-theme="dark"] .btn.primary:hover:not(:disabled) { background: #55E3A3; }
+html[data-theme="dark"] .input { background: #0E0B12; }
+html[data-theme="dark"] .input::placeholder { color: var(--chalk-3); opacity: 1; }
+html[data-theme="dark"] .seg button { background: var(--turf-700); }
+html[data-theme="dark"] .seg button:hover:not(:disabled):not([aria-pressed="true"]) { background: var(--turf-600); }
+html[data-theme="dark"] .seg button[aria-pressed="true"] { background: #1C4D37; color: #FFFFFF; box-shadow: inset 0 0 0 2px var(--card); }
+html[data-theme="dark"] .pos:not(.alt) { background: #463C55; color: var(--chalk); }
+html[data-theme="dark"] .pill { background: var(--turf-700); }
+html[data-theme="dark"] .swatch[aria-pressed="true"] { border-color: var(--turf-800); box-shadow: 0 0 0 3px var(--chalk); }
+
+/* ---------- cards you pick ---------- */
+html[data-theme="dark"] .fcard, html[data-theme="dark"] .style, html[data-theme="dark"] .stab { background: var(--turf-700); border-color: var(--line); }
+html[data-theme="dark"] .fcard:hover, html[data-theme="dark"] .style:hover, html[data-theme="dark"] .stab:hover { background: var(--turf-600); }
+html[data-theme="dark"] .fcard[aria-pressed="true"], html[data-theme="dark"] .style[aria-pressed="true"], html[data-theme="dark"] .stab[aria-pressed="true"] { background: #1B3A2D; border-color: var(--card); color: var(--chalk); }
+html[data-theme="dark"] .tcard { background: var(--turf-800); border-right-color: var(--soft); border-bottom-color: var(--soft); border-left-color: var(--soft); }
+
+/* ---------- player cards and the lot ---------- */
+html[data-theme="dark"] .lot:not(.t-bronze):not(.t-silver):not(.t-gold), html[data-theme="dark"] .pcard:not(.t-bronze):not(.t-silver):not(.t-gold) { --frame: #93799F; --tint: #35243F; }
+html[data-theme="dark"] .lot.t-bronze, html[data-theme="dark"] .pcard.t-bronze { --tint: #3B2518; }
+html[data-theme="dark"] .lot.t-silver, html[data-theme="dark"] .pcard.t-silver { --tint: #2B333D; }
+html[data-theme="dark"] .lot.t-gold, html[data-theme="dark"] .pcard.t-gold { --tint: #40320F; }
+html[data-theme="dark"] .pcard { background: linear-gradient(160deg, var(--tint) 0%, #1E1A25 70%); }
+html[data-theme="dark"] .lot { background: #221D2A; color: var(--chalk); box-shadow: 0 0 0 3px color-mix(in srgb, var(--frame) 75%, transparent), 0 18px 40px rgba(0,0,0,.5); }
+html[data-theme="dark"] .lot.t-gold { box-shadow: 0 0 0 3px var(--gold), 0 0 24px rgba(239,194,82,.14), 0 18px 40px rgba(0,0,0,.5); }
+html[data-theme="dark"] .lot .chips .pos.alt { border-color: var(--line); }
+html[data-theme="dark"] .lot .ovrchip, html[data-theme="dark"] .lot.t-gold .ovrchip { background: #463C55; border-color: #463C55; color: var(--chalk); }
+html[data-theme="dark"] .lot .stats div, html[data-theme="dark"] .lot .lotbid { border-top-color: rgba(255,255,255,.14); }
+html[data-theme="dark"] .lot .stats b.hi { color: var(--gold); }
+html[data-theme="dark"] .lot .clock circle:first-child { stroke: rgba(255,255,255,.16); }
+html[data-theme="dark"] .lot .clock .ringfg { stroke: var(--card); }
+html[data-theme="dark"] .lot .clock.hot .ringfg, html[data-theme="dark"] .lot .clock .ringfg[stroke="#E90052"] { stroke: #FF4F82; }
+html[data-theme="dark"] .lot .clock.hot .secs { color: var(--red-text); }
+html[data-theme="dark"] .lot .stampwrap { background: rgba(11,9,14,.92); color: var(--chalk); }
+html[data-theme="dark"] .lot .stampwrap .to { color: var(--chalk); }
+html[data-theme="dark"] .stamp { background: #0B090E; }
+/* Manager colours are all light or mid, so dark lettering reads on every one; white does not. */
+html[data-theme="dark"] .autowho .autom { color: #0B090E; text-shadow: none; }
+
+/* ---------- bid keys ---------- */
+html[data-theme="dark"] .bidbar .btn, html[data-theme="dark"] .typebid .btn { background: #40374E; border-color: #8C7F9E; color: #FFFFFF; }
+html[data-theme="dark"] .bidbar .btn { box-shadow: 0 4px 0 #62566F; }
+html[data-theme="dark"] .bidbar .btn:hover:not(:disabled), html[data-theme="dark"] .typebid .btn:hover:not(:disabled) { background: #51465F; }
+html[data-theme="dark"] .bidbar .btn:active:not(:disabled) { box-shadow: 0 1px 0 #62566F; }
+html[data-theme="dark"] .bidbar .btn.allin { background: var(--card); border-color: var(--card); color: var(--card-ink); box-shadow: 0 4px 0 #17774C; }
+html[data-theme="dark"] .bidbar .btn.allin:hover:not(:disabled) { background: #55E3A3; }
+html[data-theme="dark"] .bidbar .btn.skip { background: var(--red); border-color: #E8467A; color: #FFFFFF; box-shadow: 0 4px 0 #7A0A2F; }
+html[data-theme="dark"] .bidbar .btn.skip:hover:not(:disabled) { background: #DD1C5A; }
+html[data-theme="dark"] .bidbar .btn.allin.armed, html[data-theme="dark"] .bidbar .btn.allin.armed:hover:not(:disabled) { background: var(--red); border-color: #E8467A; color: #FFFFFF; box-shadow: 0 4px 0 #7A0A2F; }
+html[data-theme="dark"] .bidbar .btn:disabled, html[data-theme="dark"] .bidbar .btn.allin:disabled, html[data-theme="dark"] .bidbar .btn.skip:disabled, html[data-theme="dark"] .typebid .btn:disabled { background: var(--turf-800); border: 2px dashed #5D526C; color: var(--chalk-3); box-shadow: none; opacity: 1; }
+/* Leading: the raise keys still work, so step them back without making them unreadable. */
+html[data-theme="dark"] .bidpanel.leading .bidbar .btn[data-act="bid"], html[data-theme="dark"] .bidpanel.leading .bidbar .btn.allin { opacity: .8; box-shadow: none; }
+html[data-theme="dark"] .bidpanel.leading .typebid { opacity: .8; }
+
+/* ---------- manager tiles ----------
+   Outlined in the manager's colour (--c), filled with it while they lead, red once they are out. */
+html[data-theme="dark"] .mt { background: var(--turf-700); color: var(--chalk); border-color: var(--c); box-shadow: 0 3px 8px rgba(0,0,0,.3); }
+html[data-theme="dark"] .mt.me { background: #3A3247; }
+html[data-theme="dark"] .mt.out { opacity: 1; background: #141118; border-color: #3D3549; border-left-color: var(--c); box-shadow: none; }
+html[data-theme="dark"] .mt.out .n, html[data-theme="dark"] .mt.out .b, html[data-theme="dark"] .mt.out .mts { color: var(--chalk-3); }
+html[data-theme="dark"] .mt.lead { background: var(--c); border-color: var(--c); color: #0B090E; box-shadow: 0 0 0 2px rgba(255,255,255,.7), 0 0 16px color-mix(in srgb, var(--c) 45%, transparent); }
+html[data-theme="dark"] .mt.lead .mts, html[data-theme="dark"] .mt.lead .mts .lead, html[data-theme="dark"] .mt.lead .mts .b, html[data-theme="dark"] .mt.lead .tag, html[data-theme="dark"] .mt.lead .need { color: #0B090E; }
+html[data-theme="dark"] .mt.isout { opacity: 1; background: #7A0A2C; border-color: #E90052; border-left-color: var(--c); color: #FFFFFF; box-shadow: none; }
+html[data-theme="dark"] .mt.isout .n, html[data-theme="dark"] .mt.isout .mts, html[data-theme="dark"] .mt.isout .mts .b, html[data-theme="dark"] .mt.isout .tag, html[data-theme="dark"] .mt.isout .need { color: #FFFFFF; }
+html[data-theme="dark"] .bidpanel.isout { background: #4A0C25; border-color: #E90052; }
+/* The card takes the top bidder's colour (--lead); the clock sits on a dark disc inside it. */
+html[data-theme="dark"] .lot.bidon { box-shadow: 0 0 0 4px var(--lead), 0 0 22px color-mix(in srgb, var(--lead) 45%, transparent), 0 18px 40px rgba(0,0,0,.5); }
+html[data-theme="dark"] .lot.bidon .lotbid { border-top-color: transparent; }
+html[data-theme="dark"] .lot.bidon .lotbid .bid, html[data-theme="dark"] .lot.bidon .lotbid .bid small, html[data-theme="dark"] .lot.bidon .lotbid .leader { color: #0B090E; }
+html[data-theme="dark"] .lot.bidon .lotbid .clock { background: #0B090E; }
+html[data-theme="dark"] .lot.bidon .lotbid .clock .secs { color: var(--chalk); }
+html[data-theme="dark"] .lot.bidon .lotbid .clock.hot .secs { color: var(--red-text); }
+
+/* ---------- round tabs, today's games ---------- */
+html[data-theme="dark"] .rounds li:not(.now):not(.done) { background: var(--turf-800); color: var(--chalk-3); }
+html[data-theme="dark"] .rounds li.done { background: var(--turf-700); }
+html[data-theme="dark"] .today li { border-color: #5D526C; background: var(--turf-800); }
+html[data-theme="dark"] .today li.on { border-color: var(--card); background: #1B3A2D; }
+
+/* ---------- league ---------- */
+html[data-theme="dark"] .mtabs { background: #0E0B12; }
+html[data-theme="dark"] .mtabs button[aria-selected="false"]:hover { background: var(--turf-700); }
+html[data-theme="dark"] .comm li.goal { background: #1B3A2D; }
+/* Darker than other green tints: the scorer's manager colour is small text on it. */
+html[data-theme="dark"] .timeline .ev.goal > div { background: #0F1C16; }
+html[data-theme="dark"] .lu li.off { opacity: .75; }
+html[data-theme="dark"] .goalflash div { background: rgba(11,9,14,.93); }
+html[data-theme="dark"] .goalflash .gs b { background: var(--turf-600); color: #FFFFFF; box-shadow: inset 0 0 0 2px var(--line); }
+
+/* Pitches keep their green, so the small labels on them stay light. */
+html[data-theme="dark"] .slot .sp, html[data-theme="dark"] .sq .sl { color: #EFE9F3; }
+
+/* ---------- popups ---------- */
+html[data-theme="dark"] .watchlist { box-shadow: 0 12px 24px rgba(0,0,0,.55); }
+html[data-theme="dark"] #toast { background: var(--turf-600); color: #FFFFFF; box-shadow: 0 0 0 2px var(--line), 0 10px 26px rgba(0,0,0,.55); }
+html[data-theme="dark"] .spinner { border-top-color: var(--card); }

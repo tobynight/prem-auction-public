@@ -1,0 +1,349 @@
+Ryan Giggs|92|LM|LW CM|L|91|80|86|92|40|70
+Cristiano Ronaldo|96|RW|LW ST|L|97|95|84|96|35|82
+David Beckham|89|RM|CM|L|78|86|95|84|55|72
+Robert Pires|91|LM|LW AM|L|85|86|89|91|42|65
+Marc Overmars|88|LW|LM|L|95|83|81|89|35|62
+Eden Hazard|93|LW|AM|L|92|86|89|95|34|68
+Arjen Robben|88|RW|LW|L|93|85|82|91|32|63
+Sadio Mane|91|LW|ST RW|L|93|87|81|90|45|78
+Son Heung-min|90|LW|ST RW|L|90|90|82|88|42|70
+Mohamed Salah|95|RW|ST|L|93|94|86|93|45|77
+Raheem Sterling|90|LW|RW|L|92|85|81|91|42|66
+David Ginola|87|LW|LM|L|86|82|84|91|36|72
+Steve McManaman|86|RM|LM CM|L|85|76|84|88|45|66
+Freddie Ljungberg|87|RM|LM AM|L|86|82|81|86|50|68
+Damien Duff|86|LW|RW LM|L|89|78|82|89|42|64
+Riyad Mahrez|89|RW|AM|L|85|84|86|92|35|62
+Andrei Kanchelskis|85|RM||L|93|80|77|86|38|72
+Gareth Bale|91|LW|LM LB RW|L|96|88|83|89|50|82
+Leroy Sane|86|LW|RW|L|95|83|80|88|35|66
+Alexis Sanchez|89|LW|ST AM|L|87|88|83|90|42|75
+Wilfried Zaha|84|LW|ST RW|F|88|75|73|88|38|75
+Nani|84|RW|LW|F|90|80|79|87|35|66
+Antonio Valencia|84|RM|RB|F|90|72|79|82|62|80
+Joe Cole|85|LM|AM RM|F|78|80|84|88|50|64
+Florent Malouda|85|LM|LW|F|87|82|82|85|45|77
+Willian|85|RW|LW AM|F|85|80|83|87|52|68
+Pedro|83|RW|LW|F|85|79|79|85|42|61
+Shaun Wright-Phillips|80|RM|RW|F|90|72|72|84|34|58
+Ashley Young|82|LM|LB RB RM LW|F|84|78|80|81|55|66
+Aaron Lennon|81|RM|RW|F|94|66|73|85|38|58
+Theo Walcott|82|RW|ST|F|96|80|72|80|32|60
+Bukayo Saka|90|RW|LW LB|C|88|86|85|90|55|72
+Gabriel Martinelli|82|LW|ST|C|90|78|74|84|42|67
+Leandro Trossard|81|LW|AM ST|C|79|80|79|84|38|64
+Noni Madueke|78|RW|LW|C|86|73|70|82|32|64
+Ethan Nwaneri|75|RW|AM|C|78|72|74|81|37|57
+Eberechi Eze|84|LW|AM CM|C|80|82|82|88|35|68
+Pedro Neto|82|RW|LW|C|90|73|79|85|38|59
+Jamie Gittens|75|LW|RW|C|87|69|66|81|26|56
+Alejandro Garnacho|78|LW|RW|C|88|75|69|82|31|61
+Estevao|78|RW|AM|C|84|74|73|85|29|57
+Tyrique George|70|LW|ST|C|81|66|63|74|29|60
+Jadon Sancho|77|LW|RW|C|76|70|76|83|33|56
+Emiliano Buendia|78|RW|AM|C|72|74|81|82|44|60
+Harvey Elliott|76|RW|AM CM|C|70|71|78|81|47|57
+Evann Guessand|74|LW|ST|C|84|72|65|76|32|73
+Antoine Semenyo|83|RW|ST LW|C|87|80|72|82|45|80
+Justin Kluivert|79|LW|AM|C|86|77|74|82|35|62
+Marcus Tavernier|78|LM|CM RM|C|76|76|79|79|58|70
+David Brooks|75|RW|AM|C|74|73|76|79|38|58
+Dango Ouattara|76|RW|LW|C|90|71|67|78|35|69
+Amine Adli|74|LW|RW|C|80|70|72|78|34|63
+Ben Doak|72|RW|LW|C|89|62|66|79|29|58
+Rayan|70|RW|LW|C|83|67|62|75|27|59
+Kevin Schade|77|LW|ST|C|93|74|65|77|32|72
+Keane Lewis-Potter|74|LW|LB|C|80|70|70|76|55|70
+Reiss Nelson|71|RW|LW|C|81|70|68|77|27|58
+Kaoru Mitoma|83|LW|LM|C|86|77|76|87|40|66
+Yankuba Minteh|75|RW|LW|C|89|69|67|78|29|64
+Brajan Gruda|70|LW|AM|C|77|66|69|76|29|57
+Solly March|78|RM|LM RB|C|76|73|80|79|55|62
+Simon Adingra|74|LW|RW|C|88|69|65|78|29|61
+Jaidon Anthony|74|LW|LM|C|81|71|69|76|48|62
+Loum Tchaouna|69|RW|LW|C|82|65|63|73|29|59
+Marcus Edwards|70|RW|AM|C|77|65|69|78|27|51
+Jacob Bruun Larsen|69|LW|RW ST|C|78|66|66|71|39|64
+Ismaila Sarr|80|RW|ST|C|92|77|71|80|38|73
+Yeremy Pino|77|LW|RW AM|C|79|72|77|81|38|58
+Iliman Ndiaye|80|LW|AM ST|C|83|74|75|86|36|66
+Jack Grealish|85|LW|AM|C|78|76|84|89|40|73
+Dwight McNeil|78|LM|LW AM|C|73|74|82|78|45|65
+Tyler Dibling|70|RW|AM|C|77|64|67|77|31|57
+Harry Wilson|78|RW|AM|C|74|78|79|80|35|58
+Adama Traore|79|RW|RM|C|96|67|66|84|30|84
+Samuel Chukwueze|72|RW|LW|C|84|68|66|78|26|56
+Alex Iwobi|78|RW|CM AM|C|77|71|79|80|50|69
+Daniel James|74|RW|LW|C|91|67|67|76|34|57
+Wilfried Gnonto|73|LW|RW|C|82|69|66|78|29|60
+Brenden Aaronson|71|RW|AM|C|77|65|69|75|49|57
+Jack Harrison|77|LM|LW RW|C|81|72|77|80|46|63
+Noah Okafor|72|LW|ST|C|82|70|66|75|28|64
+Cody Gakpo|83|LW|ST|C|83|82|78|84|40|78
+Federico Chiesa|74|RW|LW|C|81|73|68|78|32|62
+Rio Ngumoha|68|LW||C|84|62|62|77|24|51
+Jeremy Doku|83|LW|RW|C|95|71|74|90|30|65
+Savinho|80|RW|LW|C|89|70|75|86|30|56
+Oscar Bobb|72|RW|AM|C|78|67|70|78|29|51
+Amad Diallo|81|RW|AM|C|85|76|77|87|39|61
+Bryan Mbeumo|85|RW|ST|C|85|85|81|85|42|74
+Anthony Gordon|84|LW|ST|C|92|78|76|84|46|71
+Harvey Barnes|80|LW|LM|C|86|79|72|81|38|64
+Jacob Murphy|78|RW|RM|C|81|75|77|78|46|71
+Anthony Elanga|78|RW|LW|C|93|70|73|79|35|65
+Callum Hudson-Odoi|76|LW|RW|C|82|71|72|81|37|59
+Dan Ndoye|75|RW|LW|C|89|68|68|78|37|64
+Omari Hutchinson|75|RW|AM|C|83|70|71|81|30|56
+Dilane Bakwa|70|RW||C|84|65|66|75|29|58
+Chemsdine Talbi|69|RW|LW|C|83|63|64|75|34|57
+Bertrand Traore|75|RW|LW|C|82|74|72|79|30|68
+Romaine Mundle|69|LW|RW|C|85|62|63|76|28|56
+Mohammed Kudus|82|RW|AM|C|80|76|74|85|44|76
+Dejan Kulusevski|83|RW|AM|C|75|79|83|84|50|78
+Brennan Johnson|79|RW|ST|C|90|78|70|78|32|65
+Wilson Odobert|70|LW|RW|C|82|63|64|77|27|57
+Mathys Tel|73|LW|ST|C|85|71|64|77|29|66
+Jarrod Bowen|84|RW|ST|C|85|81|78|83|45|74
+Crysencio Summerville|77|LW|RW|C|84|72|71|84|30|52
+Hwang Hee-chan|78|LW|ST|C|86|76|67|78|35|72
+Jean-Ricner Bellegarde|72|RW|AM|C|78|66|72|78|41|60
+Jhon Arias|75|RW|LW|C|83|70|75|80|45|65
+Lee Sharpe|80|LM|LB|F|88|72|76|82|40|64
+Chris Waddle|80|RM|LM AM|F|71|77|83|85|30|61
+Keith Gillespie|76|RM||F|89|61|73|79|35|58
+Jason Wilcox|77|LM|LB|F|80|66|76|76|50|65
+Stuart Ripley|75|RM||F|84|64|74|76|38|66
+Darren Anderton|82|RM|CM|F|80|76|84|80|50|62
+Ruel Fox|76|RM||F|87|66|72|80|30|56
+Scott Sellars|76|LM|CM|F|72|68|80|78|45|58
+Peter Beagrie|75|LM||F|83|66|74|80|30|58
+Anders Limpar|77|LW|LM|F|83|71|75|84|28|52
+Steve Stone|78|RM|CM|F|80|70|76|76|55|70
+Trevor Sinclair|80|RM|LM ST|F|86|74|72|81|50|74
+Andy Impey|72|RM|RB|F|82|59|69|73|58|63
+Ian Woan|74|LM||F|72|74|76|74|40|62
+Nicky Summerbee|73|RM||F|77|61|77|71|40|59
+Jason McAteer|75|RM|CM RB|F|76|62|72|72|62|70
+Mark Walters|74|LW|LM|F|80|70|72|80|28|58
+John Barnes|83|LM|CM|F|70|78|84|84|55|74
+Andy Sinton|76|LM|RM|F|78|68|76|78|40|60
+Tony Daley|72|RW|RM|F|91|63|63|75|25|56
+John Salako|73|LM||F|82|64|70|75|32|62
+Peter Ndlovu|76|LW|ST|F|89|71|65|81|26|61
+Oyvind Leonhardsen|77|RM|CM|F|79|71|75|76|56|67
+Neil Ardley|70|RM|RB|F|72|60|72|68|52|64
+Regi Blinker|68|LW||F|80|62|62|74|24|55
+Ray Parlour|80|RM|CM|F|80|68|76|76|70|78
+Glenn Helder|70|LW||F|82|60|66|77|24|51
+Jose Antonio Reyes|80|LW|ST|F|84|76|76|83|34|62
+Alexander Hleb|81|RM|AM CM|F|77|69|82|87|45|59
+Samir Nasri|84|LM|AM CM|F|79|77|86|89|41|59
+Andrey Arshavin|83|LW|AM|F|84|80|82|88|30|58
+Gervinho|75|LW|ST|F|90|68|65|81|25|58
+Alex Oxlade-Chamberlain|80|RM|CM|F|85|73|77|83|46|73
+Lukas Podolski|79|LW|ST|F|79|84|73|77|30|73
+Nicolas Pepe|77|RW||F|87|75|72|82|25|61
+Jermaine Pennant|75|RM||F|83|61|75|75|35|59
+Jesper Gronkjaer|77|RM||F|87|67|71|81|30|63
+Dan Petrescu|80|RM|RB|F|78|72|80|80|60|62
+Boudewijn Zenden|77|LM|CM|F|77|67|77|79|50|63
+Juan Cuadrado|70|RW|RM RB|F|86|62|66|78|39|60
+Andre Schurrle|79|LW|RW|F|85|79|74|80|35|68
+Christian Pulisic|79|LW|RW AM|F|86|75|75|84|35|59
+Hakim Ziyech|79|RW|AM|F|71|77|84|83|35|58
+Mykhailo Mudryk|70|LW||F|93|64|62|76|27|60
+Victor Moses|79|RW|RM RB LW|F|85|70|72|80|62|76
+Salomon Kalou|77|LW|ST RW|F|84|74|70|79|30|66
+Yossi Benayoun|80|RM|AM|F|76|74|80|86|38|56
+Quinton Fortune|70|LM|LB CM|F|74|60|68|71|54|64
+Luke Chadwick|66|RM||F|76|57|64|70|29|55
+Jesper Blomqvist|73|LW|LM|F|82|62|70|78|29|57
+Jordi Cruyff|72|RM|AM|F|72|68|72|76|34|58
+Karel Poborsky|74|RM||F|80|68|72|78|37|62
+Park Ji-sung|80|RM|LM CM|F|80|70|76|80|62|72
+Gabriel Obertan|64|RM|RW|F|85|55|58|72|25|55
+Bebe|58|RW||F|80|59|49|64|26|64
+Zoran Tosic|62|LW||F|77|57|59|69|24|49
+Adnan Januzaj|74|RW|LW AM|F|75|69|73|82|26|53
+Angel Di Maria|82|RW|LW CM|F|88|78|86|88|46|62
+Memphis Depay|73|LW|ST|F|83|73|71|79|30|69
+Anthony Martial|82|LW|ST|F|89|81|74|86|31|72
+Jesse Lingard|78|RW|AM|F|81|75|77|81|46|61
+Antony|72|RW||F|85|70|70|82|31|59
+Marcus Rashford|86|LW|ST|F|92|85|77|86|38|74
+Patrik Berger|80|LM|AM|F|76|84|80|80|40|72
+Vladimir Smicer|76|RM|AM|F|75|73|77|80|35|58
+Harry Kewell|82|LW|LM ST|F|85|78|78|85|30|66
+Mark Gonzalez|66|LW|LM|F|84|62|60|71|24|51
+Ryan Babel|74|LW|ST|F|86|74|66|78|28|70
+Albert Riera|76|LW|LM|F|77|75|75|79|36|69
+Dirk Kuyt|81|RW|ST|F|75|79|75|75|59|81
+Stewart Downing|79|LM|LW RM|F|79|73|81|78|40|61
+Jordon Ibe|69|RW|LW|F|87|61|65|77|31|63
+Lazar Markovic|62|RW|LW|F|82|57|60|72|27|51
+Philippe Coutinho|87|LW|AM CM|F|80|85|87|91|38|60
+Xherdan Shaqiri|77|RW|AM|F|74|78|78|82|37|70
+Luis Diaz|85|LW|ST|F|92|80|75|88|39|73
+Luis Garcia|78|RW|AM|F|74|76|76|82|35|56
+El Hadji Diouf|72|RW|ST|F|80|66|66|78|35|66
+Bruno Cheyrou|64|LM|CM|F|62|62|70|68|41|59
+Martin Petrov|79|LW|LM|F|83|79|77|81|30|65
+Elano|79|RM|CM|F|69|79|83|77|45|61
+Robinho|80|LW|ST|F|83|77|75|88|25|52
+Craig Bellamy|83|LW|ST RW|F|92|82|74|83|36|63
+Adam Johnson|78|RW|LW|F|82|75|77|82|30|54
+Scott Sinclair|77|LW|LM|F|86|75|68|79|28|58
+Jesus Navas|81|RW|RM RB|F|92|66|78|82|45|58
+Ferran Torres|77|RW|ST|F|76|75|73|78|39|60
+Simon Davies|76|RM|LM|F|73|69|77|76|45|63
+David Bentley|79|RM|CM|F|74|77|84|77|35|62
+Niko Kranjcar|77|LM|AM|F|69|76|80|79|38|65
+Erik Lamela|78|RW|AM|F|74|74|76|82|54|62
+Nacer Chadli|77|LM|AM|F|75|76|73|78|38|71
+Andros Townsend|77|RW|LW|F|85|75|71|79|38|63
+Lucas Moura|80|RW|LW|F|87|74|73|84|32|59
+Steven Bergwijn|74|LW|RW|F|85|69|67|77|29|57
+Ivan Perisic|78|LW|LM LB|F|76|76|76|77|54|74
+Bryan Gil|64|LW||F|81|59|64|77|30|45
+Manor Solomon|72|LW|RW|F|83|68|68|80|25|50
+Timo Werner|74|LW|ST|F|91|73|69|76|31|69
+Jose Dominguez|68|LW||F|86|58|62|77|24|44
+Steed Malbranque|78|RM|CM AM|F|74|70|78|82|45|62
+Nick Barmby|78|RM|AM ST|F|77|73|77|81|43|59
+Kevin Kilbane|73|LM|LB|F|73|63|71|69|58|73
+Steven Pienaar|82|LM|AM|F|77|71|83|85|53|63
+Kevin Mirallas|79|RW|LW|F|86|79|74|82|30|66
+Gerard Deulofeu|77|RW|LW|F|87|73|75|83|25|52
+Yannick Bolasie|76|LW|RW|F|87|69|67|82|30|73
+Demarai Gray|75|LW|RW|F|89|71|69|79|30|59
+Ademola Lookman|73|LW|RW|F|82|70|67|78|29|55
+Bernard|72|LW||F|82|65|69|79|29|47
+Mark Pembridge|72|LM|CM|F|70|68|74|72|55|66
+Niclas Alexandersson|73|RM|CM|F|76|64|74|72|55|66
+Marc Albrighton|78|RM|LM|F|79|67|81|75|56|66
+Leon Bailey|79|RW|LW|F|91|77|71|83|30|61
+Moussa Diaby|77|RW||F|92|71|73|81|28|56
+Anwar El Ghazi|73|RW|LW|F|84|72|66|76|28|68
+Robert Snodgrass|76|RM|RW|F|66|76|80|76|35|62
+Jordan Ayew|74|LW|ST RW|F|78|70|70|77|40|72
+Nolberto Solano|81|RM|RB|F|77|75|85|80|51|63
+Laurent Robert|80|LM|LW|F|82|81|80|80|30|62
+Kieron Dyer|80|RM|CM|F|91|70|76|82|45|58
+Charles N'Zogbia|79|LM|LW|F|86|76|74|82|35|62
+Jonas Gutierrez|76|LM|RM|F|80|62|72|78|58|72
+Hatem Ben Arfa|79|RW|AM|F|81|76|76|87|24|58
+Sylvain Marveaux|68|LM|AM|F|70|64|70|74|28|50
+Matt Ritchie|77|RM|LM|F|79|73|77|77|61|69
+Christian Atsu|72|LW|RW|F|84|64|68|78|29|51
+Allan Saint-Maximin|80|LW|RW|F|91|70|72|89|30|74
+Miguel Almiron|77|RW|AM|F|88|70|72|79|50|62
+Ryan Fraser|79|LW|RW|F|89|73|79|83|37|54
+Lomana LuaLua|73|LW|ST|F|87|69|63|83|26|59
+Stephen Glass|67|LM||F|75|61|67|70|35|56
+Morten Gamst Pedersen|78|LM|LW|F|74|80|80|76|35|64
+Brett Emerton|76|RM|RB|F|80|66|72|72|55|74
+Tomas Brolin|62|RW|AM|F|55|66|70|68|30|60
+Stan Lazaridis|72|LM|LB|F|84|58|70|73|50|60
+Matthew Etherington|77|LM|LW|F|81|69|79|78|36|59
+Luis Boa Morte|76|LW|LM|F|84|70|68|79|45|70
+Julien Faubert|64|RM|RB|F|80|57|61|67|49|63
+Dimitri Payet|86|LM|AM|F|74|82|90|89|32|66
+Andriy Yarmolenko|74|RW||F|69|75|73|75|29|71
+Felipe Anderson|80|RW|LW AM|F|85|74|78|84|35|62
+Said Benrahma|76|LW|AM|F|77|74|75|83|30|59
+Pablo Fornals|76|LM|AM|F|72|72|78|78|50|64
+Dusan Tadic|79|LW|AM|F|69|75|83|82|35|63
+Nathan Redmond|77|LW|RW|F|88|72|72|80|30|58
+Sofiane Boufal|72|LW|AM|F|76|66|72|83|25|50
+Moussa Djenepo|68|LW||F|86|60|60|75|29|60
+Mohamed Elyounoussi|72|LW|AM|F|77|69|71|75|40|61
+Kamaldeen Sulemana|68|LW||F|91|61|59|76|25|52
+Gaizka Mendieta|70|RM|CM|F|66|68|74|70|50|60
+Stelios Giannakopoulos|75|RM|AM|F|77|71|73|77|41|63
+Ricardo Gardner|74|LM|LB|F|81|61|71|73|59|67
+Matthew Taylor|76|LM|LB|F|73|79|77|73|56|67
+Lee Chung-yong|74|RM|AM|F|78|66|74|78|35|54
+John Robinson|72|RM|LM|F|77|63|71|72|45|59
+Dennis Rommedahl|73|RW|RM|F|91|65|67|73|29|57
+Jerome Thomas|72|LW|LM|F|86|64|64|76|30|62
+Clint Dempsey|82|LM|AM ST|F|77|83|77|81|42|75
+Zoltan Gera|75|RM|AM|F|74|74|74|75|45|70
+Kieran Richardson|73|LM|LB CM|F|78|70|70|74|50|68
+Alex Kacaniklic|68|LW||F|79|63|65|73|30|58
+Ashkan Dejagah|70|RW|LW|F|77|67|67|75|35|61
+Ivan Cavaleiro|72|LW|RW|F|80|70|68|78|30|62
+Anthony Knockaert|74|RW|RM|F|81|71|71|79|40|58
+Neeskens Kebano|72|LW|RW|F|84|70|70|78|31|53
+John Utaka|72|RW|ST|F|85|67|61|73|25|69
+Callum McManaman|70|RW|LW|F|81|65|65|75|30|61
+Shaun Maloney|74|LM|AM|F|72|74|76|78|35|56
+Marko Arnautovic|81|LW|ST|F|81|81|75|82|36|83
+Tom Ince|72|RW|AM|F|75|71|69|75|30|61
+Julio Arca|74|LM|LB CM|F|75|63|75|76|56|63
+Stephane Sessegnon|77|LW|AM|F|80|70|74|82|35|62
+Wahbi Khazri|74|LW|AM|F|72|74|76|78|38|64
+Seb Larsson|74|RM|CM|F|70|74|78|72|55|66
+James McClean|72|LM|LW LB|F|78|66|68|72|55|76
+Chris Brunt|77|LM|CM LB|F|61|77|83|73|56|69
+Matt Phillips|73|RW|LW|F|83|71|67|74|36|71
+Grady Diangana|71|RW|AM|F|79|67|69|77|30|56
+Matheus Pereira|77|RW|AM|F|71|75|81|81|35|58
+Nathan Dyer|75|RW|RM|F|89|65|71|81|31|49
+Wayne Routledge|74|RM|LM|F|86|66|70|78|38|56
+Pablo Hernandez|76|RW|AM|F|68|72|80|78|34|55
+Jefferson Montero|72|LW||F|93|62|66|80|25|52
+Andre Ayew|77|RW|LW ST|F|78|74|72|78|45|72
+Anthony Pilkington|72|LW|LM|F|76|70|70|74|35|64
+Todd Cantwell|73|LM|AM|F|71|69|73|78|40|56
+Darren Huckerby|76|LW|ST|F|92|72|64|80|25|66
+Steve Guppy|75|LM|LB|F|74|62|80|72|45|60
+Stephy Mavididi|73|LW||F|85|69|67|77|31|63
+Ahmed Musa|66|LW|ST|F|92|64|56|72|25|58
+Abdul Fatawu|72|RW||F|90|64|68|78|30|60
+Jeffrey Schlupp|74|LM|LB CM|F|84|64|68|76|55|72
+Ahmed Elmohamady|73|RM|RB|F|82|58|72|70|62|72
+Kamil Grosicki|70|LW|LM|F|85|65|67|74|30|58
+Jason Puncheon|75|LM|AM CM|F|74|72|76|77|45|64
+Bakary Sako|72|LW|LM|F|78|72|66|74|30|74
+Michael Olise|83|RW|AM|F|80|78|84|88|35|58
+Attilio Lombardo|76|RM|RW|F|78|70|76|78|40|62
+Junior Stanislas|73|LM|LW|F|74|74|74|75|35|58
+Arnaut Danjuma|72|LW|ST|F|86|70|64|77|27|60
+Roberto Pereyra|77|LM|AM CM|F|76|72|76|81|45|68
+Nordin Amrabat|72|RW||F|83|65|69|76|35|63
+Wade Elliott|71|RM|CM|F|76|64|70|72|45|60
+Chris Eagles|70|RM|RW|F|77|65|69|75|30|54
+Johann Berg Gudmundsson|76|RM|LM|F|76|70|78|75|45|70
+Scott Arfield|72|LM|CM|F|72|68|72|73|55|68
+Robbie Brady|74|LM|LB|F|72|72|78|72|50|62
+George Boyd|72|RM|LM AM|F|72|66|74|73|50|66
+Adel Taarabt|74|LW|AM|F|72|72|74|84|25|62
+Junior Hoilett|72|LW|RW|F|82|66|68|78|30|62
+Stephen Hunt|72|LM|LW|F|76|66|70|72|45|68
+Finidi George|72|RW||F|80|66|68|76|29|64
+Jaden Philogene|70|LW|RW|F|84|66|64|77|28|56
+Chiedozie Ogbene|70|RW|ST|F|90|62|60|72|40|72
+Tahith Chong|66|RW|AM|F|76|57|64|74|29|51
+Matt Jarvis|75|LM|LW|F|84|66|74|76|35|62
+Michael Kightly|72|RM|RW|F|80|68|70|75|35|58
+Helder Costa|73|RW|LW|F|86|66|68|78|29|55
+Daniel Podence|76|LW|AM|F|86|68|70|84|30|52
+Goncalo Guedes|72|LW|ST|F|84|70|68|76|29|60
+Pablo Sarabia|74|RW|AM|F|68|74|78|77|35|58
+Raphinha|82|RW|LW|F|86|79|79|85|40|65
+Luis Sinisterra|74|LW|RW|F|85|71|67|80|30|56
+Sergi Canos|72|LW|RW|F|80|68|68|74|45|66
+Jose Izquierdo|73|LW||F|86|70|66|78|30|60
+Ansu Fati|66|LW|ST|F|78|70|62|76|25|50
+Jack Clarke|72|LW||F|80|70|68|78|30|56
+Mark Kennedy|72|LM|LB|F|80|64|72|74|45|62
+Aiden McGeady|72|LW|RW|F|76|64|72|80|29|55
+Kenedy|70|LW|LB|F|82|64|66|76|45|58
+Albert Adomah|70|RW|RM|F|80|64|68|73|35|62
+Maxi Rodriguez|78|RM|LM|F|70|76|78|78|50|70
+Milan Jovanovic|66|LW|ST|F|75|67|61|71|30|61
+Marko Marin|62|LW|AM|F|80|58|66|76|23|40
+Trezeguet|72|RW|LW|F|81|71|67|75|35|63
+Alireza Jahanbakhsh|62|RW||F|78|60|60|70|29|55
+Jese|60|LW|ST|F|80|62|58|72|24|55
+Sofiane Feghouli|68|RW|RM|F|74|66|68|74|39|58

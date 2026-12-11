@@ -1,0 +1,7 @@
+node_modules/
+.community.json
+.env
+*.log
+.neon
+.env.local
+dist/

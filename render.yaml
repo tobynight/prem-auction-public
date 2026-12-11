@@ -1,0 +1,29 @@
+services:
+  - type: web
+    name: prem-auction
+    runtime: node
+    plan: free
+    buildCommand: npm install --omit=dev
+    startCommand: node server.js
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: DATABASE_URL
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false
+      # The static site's address, so the server accepts connections from it.
+      - key: ALLOWED_ORIGINS
+        sync: false
+
+  # The page itself, as a free static site: opens instantly and shows a "waking up" screen
+  # while the game server above starts.
+  - type: web
+    name: prem-auction-site
+    runtime: static
+    buildCommand: npm install --omit=dev && node scripts/build-static.js
+    staticPublishPath: ./dist
+    envVars:
+      - key: SERVER_URL
+        value: https://prem-auction.onrender.com

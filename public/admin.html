@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Prem Auction Admin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Big+Shoulders+Display:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .plist { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+    .plist li { background: var(--turf-800); border: 1px solid var(--line); border-radius: var(--r-md); padding: 10px 12px; display: grid; gap: 8px; }
+    .plist .nm { font-weight: 700; font-size: 18px; }
+    .badge { font-size: 12px; font-weight: 700; border-radius: 999px; padding: 1px 8px; background: var(--card); color: var(--card-ink); }
+    select.input { padding: 8px; }
+  </style>
+</head>
+<body>
+<div id="app">
+  <header class="topbar"><div class="wordmark">PREM <span class="xi">AUCTION</span> <span class="muted" style="font-size:20px">admin</span></div><a class="btn small ghost" href="/">Back to game</a></header>
+  <div id="root"></div>
+</div>
+<div id="toast" role="status"></div>
+<script src="/config.js"></script>
+<script>
+(function () {
+  const SERVER = String(window.PREM_SERVER || '').replace(/\/+$/, '');
+  const root = document.getElementById('root');
+  const toastEl = document.getElementById('toast');
+  const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  let pw = '';
+  try { pw = sessionStorage.getItem('bidxi-admin') || ''; } catch (e) {}
+  let profiles = [];
+  let past = [];
+  let persistent = true;
+  function toast(m) { toastEl.textContent = m; toastEl.classList.add('on'); setTimeout(() => toastEl.classList.remove('on'), 2400); }
+  async function call(path, body) {
+    const r = await fetch(SERVER + path, { method: 'POST', headers: { 'content-type': 'application/json', 'x-admin-password': pw }, body: JSON.stringify(body || {}) });
+    const j = await r.json();
+    if (r.status === 401 || r.status === 503) { pw = ''; try { sessionStorage.removeItem('bidxi-admin'); } catch (e) {} }
+    return j;
+  }
+  async function load() {
+    const r = await call('/api/admin/list');
+    if (r.error) { renderLogin(r.error); return; }
+    profiles = r.profiles; past = r.past || []; persistent = r.persistent;
+    const lr = await call('/api/admin/rooms');
+    liveRooms = lr.rooms || [];
+    render();
+  }
+  let liveRooms = [];
+  const PHASE = { lobby: 'In the lobby', formation: 'Picking formations', auction: 'Auction', setup: 'Picking tactics', league: 'League playing' };
+  function liveGames() {
+    return `<section class="panel stack" style="margin-bottom:16px">
+      <div class="row spread"><h2 style="margin:0">Live games</h2><button class="btn small" data-refresh>Refresh</button></div>
+      ${liveRooms.length ? `<ul class="plist">${liveRooms.map((g) => `<li><div class="row spread"><span class="nm">${esc(g.code)}</span>
+        <span class="faint" style="font-size:13px">${esc(PHASE[g.phase] || g.phase)}${g.round ? `, ${esc(g.round)} round` : ''}${g.onSale ? `, on sale: ${esc(g.onSale)}` : ''}</span></div>
+        <div class="faint" style="font-size:13px">${g.managers.map(esc).join(', ')}</div></li>`).join('')}</ul>` : '<p class="faint" style="margin:0">No games running right now.</p>'}
+    </section>`;
+  }
+  function renderLogin(err) {
+    root.innerHTML = `<form class="panel stack" id="login" style="max-width:420px">
+      <h2>Admin sign-in</h2>
+      ${err ? `<p style="color:#FFB4AD;margin:0">${esc(err)}</p>` : ''}
+      <div class="field"><label for="pw">Admin password</label><input id="pw" class="input" type="password" autocomplete="current-password" required></div>
+      <button class="btn primary">Sign in</button></form>`;
+    document.getElementById('login').onsubmit = (e) => {
+      e.preventDefault();
+      pw = document.getElementById('pw').value;
+      try { sessionStorage.setItem('bidxi-admin', pw); } catch (er) {}
+      load();
+    };
+  }
+  function render() {
+    const others = (id) => profiles.filter((p) => p.id !== id).map((p) => `<option value="${p.id}">${esc(p.name)}</option>`).join('');
+    root.innerHTML = `
+      ${liveGames()}
+      ${persistent ? '' : '<p class="muted">No database is connected, so the roster resets when the server restarts. Add DATABASE_URL in Render.</p>'}
+      <form class="panel row" id="add" style="margin-bottom:16px">
+        <input class="input" name="name" placeholder="New member's name" maxlength="20" required style="flex:2;min-width:160px">
+        <input class="input" name="pin" placeholder="PIN (optional)" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" style="flex:1;min-width:120px">
+        <button class="btn primary">Add to roster</button>
+      </form>
+      <p class="faint" style="font-size:14px">Leave the PIN blank and they choose their own the first time they sign in.</p>
+      <ul class="plist">${profiles.map((p) => `<li>
+        <div class="row spread"><span class="nm">${esc(p.name)}</span><span class="row" style="gap:6px">${p.status === 'new' ? '<span class="badge">new</span>' : ''}<span class="faint" style="font-size:13px">${p.leagues} leagues${p.hasPin ? '' : ', no PIN yet'}</span></span></div>
+        <div class="row" style="gap:6px">
+          ${p.status === 'new' ? `<button class="btn small primary" data-a="approve" data-id="${p.id}">Approve</button>` : ''}
+          <button class="btn small" data-a="rename" data-id="${p.id}">Rename</button>
+          <button class="btn small" data-a="resetpin" data-id="${p.id}">Reset PIN</button>
+          <select class="input" data-merge="${p.id}" aria-label="Merge ${esc(p.name)} into" style="width:auto"><option value="">Merge into…</option>${others(p.id)}</select>
+          <button class="btn small danger" data-a="delete" data-id="${p.id}">Delete</button>
+        </div></li>`).join('') || '<li class="faint">No one on the roster yet.</li>'}</ul>
+
+      <form class="panel stack" id="past" style="margin-top:24px">
+        <h2>Add a past league</h2>
+        <p class="muted" style="margin:0">For leagues you played somewhere else. Type the final table, one manager per line, winner first. Names must match the roster above. Wins, draws, losses and goals are optional: separate them with commas.</p>
+        <div class="field"><label for="pdate">Date played</label><input id="pdate" class="input" name="date" type="date" required style="max-width:220px"></div>
+        <div class="field"><label for="ptable">Final table</label>
+          <textarea id="ptable" class="input" name="table" rows="6" required placeholder="Chris, 5, 1, 0, 18, 5&#10;Sam, 2, 3, 1&#10;Alex&#10;Jordan" style="font-family:var(--body);font-size:16px"></textarea></div>
+        <p class="faint" style="font-size:14px;margin:0">Format: name, wins, draws, losses, goals for, goals against. A name on its own counts the finishing place only.</p>
+        <button class="btn primary" style="justify-self:start">Add to leaderboard</button>
+      </form>
+      ${past.length ? `<div class="panel stack" style="margin-top:16px"><h3>Past leagues added</h3><ul class="plist">${past.map((lg) => `<li><div class="row spread"><span><b>${esc(new Date(lg.at).toLocaleDateString())}</b> <span class="muted">${lg.table.map((n, i) => `${i + 1}. ${esc(n)}`).join(', ')}</span></span><button class="btn small danger" data-del="${esc(lg.id)}">Delete</button></div></li>`).join('')}</ul></div>` : ''}`;
+    document.getElementById('past').onsubmit = async (e) => {
+      e.preventDefault();
+      const d = Object.fromEntries(new FormData(e.target));
+      const rows = String(d.table).split('\n').map((l) => l.trim()).filter(Boolean).map((l) => {
+        const [name, w, dr, lo, gf, ga] = l.split(',').map((x) => x.trim());
+        return { name, w, d: dr, l: lo, gf, ga };
+      });
+      const r = await call('/api/admin/act', { type: 'importleague', date: d.date, rows });
+      if (r.error) return toast(r.error);
+      toast(`Added. ${rows[0].name} gets the title.`); load();
+    };
+    document.getElementById('add').onsubmit = async (e) => {
+      e.preventDefault();
+      const d = Object.fromEntries(new FormData(e.target));
+      const r = await call('/api/admin/act', { type: 'add', name: d.name, pin: d.pin });
+      if (r.error) return toast(r.error);
+      toast(`Added ${d.name}.`); load();
+    };
+  }
+  root.addEventListener('click', async (e) => {
+    if (e.target.closest('[data-refresh]')) { load(); return; }
+    const del = e.target.closest('[data-del]');
+    if (del) {
+      if (!confirm('Delete this past league from the leaderboard?')) return;
+      const r = await call('/api/admin/act', { type: 'deleteleague', league: del.dataset.del });
+      if (r.error) return toast(r.error);
+      toast('Deleted.'); load(); return;
+    }
+    const b = e.target.closest('[data-a]');
+    if (!b) return;
+    const p = profiles.find((x) => x.id === +b.dataset.id);
+    const type = b.dataset.a;
+    const body = { type, id: p.id };
+    if (type === 'rename') { const n = prompt(`New name for ${p.name}`, p.name); if (!n) return; body.name = n; }
+    if (type === 'resetpin' && !confirm(`Reset ${p.name}'s PIN? They'll choose a new one next time they sign in.`)) return;
+    if (type === 'delete' && !confirm(`Delete ${p.name}? Their past results disappear from the leaderboard. This cannot be undone.`)) return;
+    const r = await call('/api/admin/act', body);
+    if (r.error) return toast(r.error);
+    toast('Done.'); load();
+  });
+  root.addEventListener('change', async (e) => {
+    const s = e.target.closest('[data-merge]');
+    if (!s || !s.value) return;
+    const from = profiles.find((x) => x.id === +s.dataset.merge), into = profiles.find((x) => x.id === +s.value);
+    if (!confirm(`Merge ${from.name} into ${into.name}? All of ${from.name}'s results move to ${into.name} and ${from.name} disappears from the roster.`)) { s.value = ''; return; }
+    const r = await call('/api/admin/act', { type: 'merge', id: from.id, into: into.id });
+    if (r.error) return toast(r.error);
+    toast(`Merged into ${into.name}.`); load();
+  });
+  if (pw) load(); else renderLogin();
+})();
+</script>
+</body>
+</html>
